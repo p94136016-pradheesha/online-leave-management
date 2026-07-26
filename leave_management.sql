@@ -1,5 +1,7 @@
 CREATE DATABASE leave_management;
-create table leave_requests(
+
+USE leave_management;
+
+CREATE TABLE leave_requests(
     request_id INT PRIMARY KEY AUTO_INCREMENT
-    
 );

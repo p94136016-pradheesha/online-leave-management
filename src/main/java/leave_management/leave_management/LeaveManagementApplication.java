@@ -3,6 +3,7 @@ package leave_management.leave_management;
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 
+
 @SpringBootApplication
 public class LeaveManagementApplication {
 
@@ -14,3 +15,4 @@ public class LeaveManagementApplication {
 	}
 
 }
+
